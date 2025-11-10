@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Circle — Profil</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="center">
+    <header class="topbar">
+      <h1>Profil</h1>
+      <button id="btnLogout" class="ghost">Logout</button>
+    </header>
+
+    <form id="profileForm" class="card">
+      <label>Pseudonym
+        <input id="pseudonym" required maxlength="30" />
+      </label>
+
+      <label>Alter
+        <input id="age" type="number" min="13" max="120" required />
+      </label>
+
+      <label>Stadt (z. B. Köln)
+        <input id="city" required />
+      </label>
+
+      <label>Hobbys (Komma getrennt, z. B. Klettern, Yoga)
+        <input id="hobbies" required />
+      </label>
+
+      <label>Profilbild
+        <input id="image" type="file" accept="image/*" />
+      </label>
+
+      <div class="row">
+        <button type="submit">Speichern</button>
+        <a href="/discover.html" class="link">Überspringen & entdecken</a>
+      </div>
+    </form>
+  </main>
+
+  <script type="module" src="/js/profile.js"></script>
+</body>
+</html>

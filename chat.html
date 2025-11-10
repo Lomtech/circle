@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Circle — Chat</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <main class="center">
+    <header class="topbar">
+      <h1>Chat</h1>
+      <div>
+        <a href="/discover.html" class="ghost">Entdecken</a>
+        <a href="/profile.html" class="ghost">Profil</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Matches</h2>
+      <div id="matchList" class="list"></div>
+    </section>
+
+    <section class="card" id="chatPanel" style="display:none;">
+      <h2 id="chatWith">Chat</h2>
+      <div id="chat" class="chatbox"></div>
+      <div class="row">
+        <input id="msgInput" placeholder="Nachricht..." />
+        <button id="sendBtn">Senden</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/chat.js"></script>
+</body>
+</html>
